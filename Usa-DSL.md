@@ -4,6 +4,7 @@ Usa-DSL Structue can be seen ![here](https://github.com/Ildevana/Usa-DSL/issues/
 The Usa-DSL framework structure is based on the project life cycle process stone2005user, which is composed of steps, phases and activities.
 ***
 ## Steps 
+
 The Usa-DSL framework is composed of eleven (11) steps. The steps of the Usa-DSL framework are described below (see Figure Usa-DSL Structure). 
 
 ### Step 1 - Evaluators Profiles
@@ -51,6 +52,28 @@ When the evaluation is finalized, the used material for training and collected d
 This report must follow the evaluation method that was chosen in step "5 - Evaluation Method (HCI)". Each evaluation method provides a specific report with different fields that must be filled.
 
 ***
-There are four phases in our framework: Planning, Execution, Analysis and Results. And finally, there are thirty two (32) activities that are distributed between phases and steps.
+
+## Phases
+The Usa-DSL framework contains four phases: planning, execution, analysis and results (see Figure Usa-DSL). Each phase has a set of activities that is related to a respective step.
+
+### Phase 1 - Planning
+
+In this phase, the evaluator organizes the planning of the aspects that will be used in order to evaluate the DSL. In this phase, documents must be defined and created, as well as decision-making about the data that has to be collected or what kind of user will be part of the evaluation, for example. To summarize, this phase is where the structure and planning of the evaluation will be constructed.
+
+### Phase 2 - Execution
+
+In this phase, the documents created are used, subjects are recruited, environments are created and the evaluation is performed, following the already defined protocol.
+
+### Phase 3 - Analysis
+
+This phase aims to accomplish the analysis of the artifacts created on the Planning and Execution phases. On the Planning phase, this analysis is executed in order for the documents to be adapted and, therefore, the decisions about the evaluation execution can be made. In this phase, the analysis is focused on the collected data and tasks created.
+
+### Phase 4 - Reporting
+
+In this phase, the evaluator will register the used protocol, the created artifacts and analyzed data.
+
+## Activities
+
+And finally, there are thirty two (32) activities that are distributed between phases and steps.
 
 The Usa-DSL framework structure was planned in order to be adapted to the needs of each evaluation. It is possible to begin the "Planning" phase from any of the steps present in our framework. For example, the evaluator can start the evaluation planning by the "P1 Define Evaluators Profiles" activity, or by the "P3 Define Data Type" activity. This will improve the framework flexibility, since it allows different evaluator to start the evaluation based on the activities that they feel more comfortable with, the ones that they already have some data, or even the activities that are easier to perform for a specific DSL. Furthermore, not all steps have to be performed. Some of them might not be executed, for example, the "4 - Empirical Study Method (SE)" step is only needed if the end user will be involved.
