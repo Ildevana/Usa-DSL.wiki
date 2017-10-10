@@ -1,9 +1,9 @@
-## Usa DSL Structure
+# Usa DSL Structure
 Usa-DSL Structue can be seen ![here](https://github.com/Ildevana/Usa-DSL/issues/2)
 
 The Usa-DSL framework structure is based on the project life cycle process stone2005user, which is composed of steps, phases and activities.
 ***
-# Steps 
+## Steps 
 The Usa-DSL framework is composed of eleven (11) steps. The steps of the Usa-DSL framework are described below (see Figure Usa-DSL Structure). 
 
 ### Step 1 - Evaluators Profiles
