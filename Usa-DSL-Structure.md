@@ -6,8 +6,7 @@ The Usa-DSL framework structure is based on the project life cycle process stone
 
 The Usa-DSL framework is composed of eleven (11) steps. The steps of the Usa-DSL framework are described below (see Figure Usa-DSL Structure). 
 
-### Step 1 - [Teste](https://github.com/Ildevana/Usa-DSL/wiki/Usa-DSL)
-
+### Step 1 - Evaluator Profile
 In this step the evaluator profile is defined, instruments to identify the evaluator is applied, the evaluator profile is analyzed and a report on is written Albuquerque:2015, Barisic:2014, Cuenca:2015, Ewais:2014, Gibbs:2015.
 
 ### Step 2 - Ethical and Legal Responsibilities
