@@ -1,0 +1,3 @@
+* Steps
+* Phases
+* Acticities
