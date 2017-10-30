@@ -17,4 +17,10 @@
   
 
   * [Phases](https://github.com/Ildevana/Usa-DSL/wiki/Phases)
+    * [Phase 1 - Planning](https://github.com/Ildevana/Usa-DSL/wiki/Phases#phase-1---planning)
+    * [Phase 2 - Execution](https://github.com/Ildevana/Usa-DSL/wiki/Phases#phase-2---execution)
+    * [Phase 3 - Analysis](https://github.com/Ildevana/Usa-DSL/wiki/Phases#phase-3---analysis)
+    * [Phase 4 - Reporting](https://github.com/Ildevana/Usa-DSL/wiki/Phases#phase-4---reporting)
+
+
   * [Activities](https://github.com/Ildevana/Usa-DSL/wiki/Activities)
