@@ -1,5 +1,3 @@
-# Usa-DSL Structue 
-
 The Usa-DSL framework structure is based on the project life cycle process stone2005user, which is composed of steps, phases and activities.
 
 ![Usa-DSL Structue](https://github.com/Ildevana/Usa-DSL/blob/master/FrameworkSAC.png)
