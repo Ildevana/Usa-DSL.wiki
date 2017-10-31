@@ -2,7 +2,7 @@
 2. A. Barisic, V. Amaral, M. Goulão, and A. Aguiar. Introducing Usability Concerns Early in the DSL Development Cycle: FlowSL Experience Report. In International Workshop in Model-Driven Development Processes and Practices, pages 8–17, 2014.
 3. A. Barisic, V. Amaral, and M. Goulão. Usability Evaluation of Domain-Specific Languages. In Quality of Information and Communications Technology, pages 342–347, Setembro 2012.
 4. A. Barisic, V. Amaral, M. Goulão, and B. Barroca. Evaluating the Usability of Domain-Specific Languages. Formal and Practical Aspects of Domain-Specific Languages: Recent Developments, 2012.
-5. A. Barivsic, V. Amaral, M. Goulão, and B. Barroca. Quality in Use of Domain-specific Languages: A Case Study. In 3rd ACM SIGPLAN Workshop on Evaluation and Usability of Programming Languages and Tools, pages 65–72, New York, NY, USA, 2011.
+5. A. Barisic, V. Amaral, M. Goulão, and B. Barroca. Quality in Use of Domain-specific Languages: A Case Study. In 3rd ACM SIGPLAN Workshop on Evaluation and Usability of Programming Languages and Tools, pages 65–72, New York, NY, USA, 2011.
 ACM.
 6. M. Bernardino, A. Zorzo, and E. Rodrigues. Canopus: A Domain-Specific Language for Modeling Performance Testing. In 9
 th International Conference on Software Testing, Verification and Validation, pages 157–167. IEEE, April 2016.
