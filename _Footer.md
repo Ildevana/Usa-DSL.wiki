@@ -1,7 +1,7 @@
 ***
-                 Usa-DSL: Usability Evaluation Framework for Domain-Specific Languages
+               Usa-DSL: Usability Evaluation Framework for Domain-Specific Languages
 
-                             Scientific Researcher Ildevana Poltronieri
+                           Scientific Researcher Ildevana Poltronieri
 
-     The authors would like to acknowledge CAPES for their financial support during the development of this research.
+   The author would like to acknowledge CAPES for their financial support during the development of this research.
 ***
