@@ -51,3 +51,39 @@ The empirical experimental method will be determined soon after the definition o
 **Usability Test** - This evaluation can be applied to any of the profiles, provided you know the language domain. These tests can be applied in a controlled environment or in the natural environment, always respecting the chosen experimental empirical method.
 The evaluated metrics can be ease of use, task error rates, completion rate, effort, learning, efficiency and effectiveness; these metrics generate data which can be recorded in videos, facial expressions, mouse movements, and typed keys that are recorded in a log. They can also be obtained through checklists, questionnaires, interviews or use observation.
 
+# **P6. Define Metrics Language Validation**
+![P6. DefineMetricsLanguageValidation](https://github.com/Ildevana/Usa-DSL/blob/master/P6.%20DefineMetricsLanguageValidation.png)
+
+The metrics suggested in this Framework serve to guide the development of issues to be undertaken during the study and from them to collect data to obtain conclusions about the applied evaluation. These metrics consist of:
+
+**Understanding / Learning** - shows whether the participant learned by using and / or understands what language models represent.
+
+**Ease of use** - shows the difficulty experienced by the participant to perform the task.
+
+**Effort / Completion time** - time used to complete the task.
+
+**Perceived Complexity** - identifies whether the language can be easily used for the purpose it proposes.
+
+**Completion Rate** - number of tasks performed.
+
+**Task Error Rate** - Number of errors made while performing the task.
+
+**Efficiency** - can be measured by the number of tasks performed divided by the time used to perform them.
+
+**Efficacy** - subjective measure serves to identify if language actually represents the domain to which it was proposed.
+
+# **P7. Define Instruments Data Gathering**
+![P7. DefineInstrumentsDataGathering](https://github.com/Ildevana/Usa-DSL/blob/master/P7.%20DefineInstrumentsDataGathering.png)
+
+The collection instruments that make up the Framework are:
+
+**Heuristic Checklist** - A document containing questions based on the principles of usability proposed by Nielsen and guided by metrics defined by the US-DSL Framework.
+
+**Log Capture** - Software installed on the computer where the proposed tasks in the evaluation will be performed.
+
+**Use Observation** - The evaluator will observe and make notes about the participants who are performing the proposed tasks for language evaluation. Video recordings, data logs, and photographs can still be used to capture as much information as possible.
+
+**Interview** - The evaluator will hold an open and / or closed question session that is recorded in audio or video and will be transcribed for evaluation purposes. Annotations are still made by the interviewer to obtain information that is noticed at the time of the evaluation.
+
+**Questionnaire** - Prior to the completion of the tasks the participants will respond to the pre-test questionnaire in order to raise their profile. Another questionnaire may be used to obtain participants' opinions after completing the proposed tasks for evaluation, this questionnaire will contain questions based on the metrics proposed by the USA-DSL Framework.
+	 
