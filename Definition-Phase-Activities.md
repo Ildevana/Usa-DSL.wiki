@@ -86,4 +86,14 @@ The collection instruments that make up the Framework are:
 **Interview** - The evaluator will hold an open and / or closed question session that is recorded in audio or video and will be transcribed for evaluation purposes. Annotations are still made by the interviewer to obtain information that is noticed at the time of the evaluation.
 
 **Questionnaire** - Prior to the completion of the tasks the participants will respond to the pre-test questionnaire in order to raise their profile. Another questionnaire may be used to obtain participants' opinions after completing the proposed tasks for evaluation, this questionnaire will contain questions based on the metrics proposed by the USA-DSL Framework.
-	 
+
+# **P8. Define Instruments Instruction Training**
+![P8. DefineInstrumentsInstructionTraining](https://github.com/Ildevana/Usa-DSL/blob/master/P8.%20DefineInstrumentsInstructionTraining.png)
+
+As system instructions the Framework defines:
+
+**DSL Guide** - contains the language use instructions  and the description of its syntax and semantics.
+
+**User Scenario** - document described in scenario format that contains the task to be performed.
+
+**Language Presentation** - when the researcher presents the DSL and the usage scenario to the participants, as well as questions that have arisen about the evaluation to be performed.
