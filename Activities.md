@@ -1,25 +1,26 @@
-# Definition Phase Activities
 ***
-## **P1. Define Evaluatores Profile** 
-![EvaluatoresProfiles](https://github.com/Ildevana/Usa-DSL/blob/master/P1.DefineEvaluatoresProfiles.png)
+## [Definition Phase Activities](https://github.com/Ildevana/Usa-DSL/wiki/Definition-Phase-Activities)
+ * **[P1. Define Evaluatores Profile](https://github.com/Ildevana/Usa-DSL/wiki/Definition-Phase-Activities#p1-define-evaluatores-profile)** 
+*  **[P2. Define Informed Consent Term](https://github.com/Ildevana/Usa-DSL/wiki/Definition-Phase-Activities#p2-define-informed-consent-term)** 
 
-The user profile can be defined by:
+* **[P3. Define Data Type](https://github.com/Ildevana/Usa-DSL/wiki/Definition-Phase-Activities/_edit#p3-define-data-type)**
 
-**Expert in Human Computer Interaction** must have experience in evaluation, knowledge in usability testing and heuristic evaluation.
+* **[P4. Define Empirical Study Method](https://github.com/Ildevana/Usa-DSL/wiki/Definition-Phase-Activities/_edit#p4-define-empirical-study-method)**
 
-**Domain Analyst** must have knowledge about the domain of the language being modeled and have experience in this type of application.
+* **[P5. Define Evaluation Usability Type](https://github.com/Ildevana/Usa-DSL/wiki/Definition-Phase-Activities/_edit#p5-define-evaluation-usability-type)**
 
-**Domain Developer** this profile may be from those who developed the language or from a developer with experience in DSL development and / or in the language domain. 
+* **[P6. Define Metrics Language Validation](https://github.com/Ildevana/Usa-DSL/wiki/Definition-Phase-Activities/_edit#p6-define-metrics-language-validation)**
 
-**Domain Tester** a test professional who has knowledge in both DSL and the domain being evaluated.
+* **[P7. Define Instruments Data Gathering](https://github.com/Ildevana/Usa-DSL/wiki/Definition-Phase-Activities/_edit#p7-define-instruments-data-gathering)**
 
-Domain experts do not need to have previous usability testing experience, but are expected to have some experience in the Domain being evaluated.
+* **[P8. Define Instruments Instruction Training](https://github.com/Ildevana/Usa-DSL/wiki/Definition-Phase-Activities/_edit#p8-define-instruments-instruction-training)**
+
+* **[P9. Define Execution Place](https://github.com/Ildevana/Usa-DSL/wiki/Definition-Phase-Activities/_edit#p9-define-execution-place)**
+
+* **[P10. Define Data Storage](https://github.com/Ildevana/Usa-DSL/wiki/Definition-Phase-Activities/_edit#p10-define-data-storage)**
+
+* **[P11. Define Study Reporting](https://github.com/Ildevana/Usa-DSL/wiki/Definition-Phase-Activities/_edit#p11-define-study-reporting)**
+
 ***
 
-## **P2. Define Informed Consent Term** 
-
-![DefineInformedConsentTerm](https://github.com/Ildevana/Usa-DSL/blob/master/P2.%20DefineInformedConsentTerm.png)
-
-**Informed Consent Term (TCLE)** this must present the research objectives, the right to withdraw at any time and the confidentiality of their data.
-
-**Term Data Access Agreement (TCUD)** in this term is also defined the objective of the research, the data to be accessed, the right of withdrawal in the provision of access and secrecy of the information obtained.
+## [Execution Phase Activities](https://github.com/Ildevana/Usa-DSL/wiki/Execution-Phase-Activities)
