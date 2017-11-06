@@ -97,3 +97,36 @@ As system instructions the Framework defines:
 **User Scenario** - document described in scenario format that contains the task to be performed.
 
 **Language Presentation** - when the researcher presents the DSL and the usage scenario to the participants, as well as questions that have arisen about the evaluation to be performed.
+
+# **P9. Define Execution Place**
+![P9. DefineExecutionPlace](https://github.com/Ildevana/Usa-DSL/blob/master/P9.%20DefineExecutionPlace.png)
+
+The evaluation site should be defined at the beginning of the planning, respecting the definition of the experimental method and evaluation. These locations can be at:
+
+**Laboratory** - In this environment the evaluator has control over the threats of the study, as well as about the actions of the participants, avoiding interruptions of the test.
+
+**WEB / E-mail** - the evaluation in this case can be sent by email or via a link from a web page. This type of evaluation becomes less formal and the evaluator is not guaranteed the participant's response. In this case, the evaluator will not be able to measure time or perform user recordings because these data do not have the necessary accuracy as in a laboratory test.
+
+**Industry / Natural Environment** - the evaluation will take place in the working environment of the team that is evaluating the language.
+
+# **P10. Define Data Storage**
+
+![P10. DefineDataStorage](https://github.com/Ildevana/Usa-DSL/blob/master/P10.%20DefineDataStorage.png)
+
+Data packaging is an important activity because storing the information and documents used in the evaluation will later be able to replicate the evaluation. Information about the evaluation can be stored in:
+
+**Data Repository** - storage in a database that is easily accessible by evaluators, which can be in the cloud or in a physical environment within a research lab or company.
+
+**Recording Actions** - These recordings can be through logs, stored in the appraiser's own machine, in video or audio and can be available on a USB stick or DVD.
+
+**Printed Documents** - Documents used to assist in training, task descriptions and questionnaires must be archived by the researcher in order to be consulted as needed.
+
+# **P11. Define Study Reporting**
+
+![P11. DefineStudyReporting](https://github.com/Ildevana/Usa-DSL/blob/master/P11.%20DefineStudyReporting.png)
+
+Data reporting can be done through:
+
+**Scientific Publications** - Article published in proceedings of conferences, articles published in newspapers or magazines and books and chapters.
+
+**Report** - A formal document intended to report evaluation data and language that has been evaluated for industry or research project.
