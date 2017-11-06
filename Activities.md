@@ -24,3 +24,17 @@
 ***
 
 ## [Execution Phase Activities](https://github.com/Ildevana/Usa-DSL/wiki/Execution-Phase-Activities)
+
+
+
+***
+
+## [Analysis Phase Activities](https://github.com/Ildevana/Usa-DSL/wiki/Analysis-Phase-Activities)
+
+
+***
+
+
+## [Reporting Phase Activities](https://github.com/Ildevana/Usa-DSL/wiki/Reporting-Phase-Activities)
+
+***
