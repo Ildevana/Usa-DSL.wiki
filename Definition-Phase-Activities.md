@@ -1,4 +1,4 @@
-# **P1. Define Evaluatores Profile** 
+##  **P1. Define Evaluatores Profile** 
 ![EvaluatoresProfiles](https://github.com/Ildevana/Usa-DSL/blob/master/P1.DefineEvaluatoresProfiles.png)
 
 The user profile can be defined by:
@@ -14,7 +14,7 @@ The user profile can be defined by:
 Domain experts do not need to have previous usability testing experience, but are expected to have some experience in the Domain being evaluated.
 ***
 
-# **P2. Define Informed Consent Term** 
+## **P2. Define Informed Consent Term** 
 
 ![DefineInformedConsentTerm](https://github.com/Ildevana/Usa-DSL/blob/master/P2.%20DefineInformedConsentTerm.png)
 
@@ -22,7 +22,7 @@ Domain experts do not need to have previous usability testing experience, but ar
 
 **Term Data Access Agreement (TCUD)** in this term is also defined the objective of the research, the data to be accessed, the right of withdrawal in the provision of access and secrecy of the information obtained.
 
-# **P3. Define Data Type**
+## **P3. Define Data Type**
 
 ![P3. Define Data Type](https://github.com/Ildevana/Usa-DSL/blob/master/P3.%20DefineDataType.png)
 
@@ -32,7 +32,7 @@ The data may also be **Qualitative**, when it is sought to obtain the subjective
 
 Data can still be combined by using multiple choice questionnaires and open questions.
 
-# **P4. Define Empirical Study Method**
+## **P4. Define Empirical Study Method**
 ![P4. Define Empirical Study Method](https://github.com/Ildevana/Usa-DSL/blob/master/P4.%20DefineEmpiricalStudyMethod.png)
 
 The empirical experimental method will be determined soon after the definition of the participant's profile and the data to be collected. With these steps aligned, we search for the type of experimental method to be applied.
@@ -43,7 +43,7 @@ The empirical experimental method will be determined soon after the definition o
  
 **Case Study** - Nevertheless, if the study is carried out in a natural environment or in a company and the profiles are Analyst, Developer and Domain Tester and the qualitative data, the evaluation will use a case study as an experimental method.
 
-# **P5. Define Evaluation Usability Type**
+## **P5. Define Evaluation Usability Type**
 ![P5. DefineEvaluationUsabilityType](https://github.com/Ildevana/Usa-DSL/blob/master/P5.%20DefineEvaluationUsabilityType.png)
 
 **Heuristic Evaluation** - a method developed by Nielsen that suggests an evaluation by IHC specialists with experience in this type of evaluation, also recommends that the inspection be performed by a number of three to five evaluators with the purpose of identifying the greatest number of usability problems . Heuristic evaluation is a usability inspection method and follows a set of 10 principles e.g. consistency, flexibility and efficiencies, for which the evaluator fills a heuristic checklist containing the annotations of the problems encountered.
@@ -51,7 +51,7 @@ The empirical experimental method will be determined soon after the definition o
 **Usability Test** - This evaluation can be applied to any of the profiles, provided you know the language domain. These tests can be applied in a controlled environment or in the natural environment, always respecting the chosen experimental empirical method.
 The evaluated metrics can be ease of use, task error rates, completion rate, effort, learning, efficiency and effectiveness; these metrics generate data which can be recorded in videos, facial expressions, mouse movements, and typed keys that are recorded in a log. They can also be obtained through checklists, questionnaires, interviews or use observation.
 
-# **P6. Define Metrics Language Validation**
+## **P6. Define Metrics Language Validation**
 ![P6. DefineMetricsLanguageValidation](https://github.com/Ildevana/Usa-DSL/blob/master/P6.%20DefineMetricsLanguageValidation.png)
 
 The metrics suggested in this Framework serve to guide the development of issues to be undertaken during the study and from them to collect data to obtain conclusions about the applied evaluation. These metrics consist of:
@@ -72,7 +72,7 @@ The metrics suggested in this Framework serve to guide the development of issues
 
 **Efficacy** - subjective measure serves to identify if language actually represents the domain to which it was proposed.
 
-# **P7. Define Instruments Data Gathering**
+## **P7. Define Instruments Data Gathering**
 ![P7. DefineInstrumentsDataGathering](https://github.com/Ildevana/Usa-DSL/blob/master/P7.%20DefineInstrumentsDataGathering.png)
 
 The collection instruments that make up the Framework are:
@@ -87,7 +87,7 @@ The collection instruments that make up the Framework are:
 
 **Questionnaire** - Prior to the completion of the tasks the participants will respond to the pre-test questionnaire in order to raise their profile. Another questionnaire may be used to obtain participants' opinions after completing the proposed tasks for evaluation, this questionnaire will contain questions based on the metrics proposed by the USA-DSL Framework.
 
-# **P8. Define Instruments Instruction Training**
+## **P8. Define Instruments Instruction Training**
 ![P8. DefineInstrumentsInstructionTraining](https://github.com/Ildevana/Usa-DSL/blob/master/P8.%20DefineInstrumentsInstructionTraining.png)
 
 As system instructions the Framework defines:
@@ -98,7 +98,7 @@ As system instructions the Framework defines:
 
 **Language Presentation** - when the researcher presents the DSL and the usage scenario to the participants, as well as questions that have arisen about the evaluation to be performed.
 
-# **P9. Define Execution Place**
+## **P9. Define Execution Place**
 ![P9. DefineExecutionPlace](https://github.com/Ildevana/Usa-DSL/blob/master/P9.%20DefineExecutionPlace.png)
 
 The evaluation site should be defined at the beginning of the planning, respecting the definition of the experimental method and evaluation. These locations can be at:
@@ -109,7 +109,7 @@ The evaluation site should be defined at the beginning of the planning, respecti
 
 **Industry / Natural Environment** - the evaluation will take place in the working environment of the team that is evaluating the language.
 
-# **P10. Define Data Storage**
+## **P10. Define Data Storage**
 
 ![P10. DefineDataStorage](https://github.com/Ildevana/Usa-DSL/blob/master/P10.%20DefineDataStorage.png)
 
@@ -121,7 +121,7 @@ Data packaging is an important activity because storing the information and docu
 
 **Printed Documents** - Documents used to assist in training, task descriptions and questionnaires must be archived by the researcher in order to be consulted as needed.
 
-# **P11. Define Study Reporting**
+## **P11. Define Study Reporting**
 
 ![P11. DefineStudyReporting](https://github.com/Ildevana/Usa-DSL/blob/master/P11.%20DefineStudyReporting.png)
 
