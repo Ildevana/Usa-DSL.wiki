@@ -48,7 +48,7 @@ The empirical experimental method will be determined soon after the definition o
 
 **Heuristic Evaluation** - a method developed by Nielsen that suggests an evaluation by IHC specialists with experience in this type of evaluation, also recommends that the inspection be performed by a number of three to five evaluators with the purpose of identifying the greatest number of usability problems . Heuristic evaluation is a usability inspection method and follows a set of 10 principles e.g. consistency, flexibility and efficiencies, for which the evaluator fills a heuristic checklist containing the annotations of the problems encountered.
 
-**Usability Test** - This evaluation can be applied to any of the profiles, provided you know the language domain. These tests can be applied in a controlled environment or in the natural environment, always respecting the chosen experimental empirical method.
+**Usability Testing** - This evaluation can be applied to any of the profiles, provided you know the language domain. These tests can be applied in a controlled environment or in the natural environment, always respecting the chosen experimental empirical method.
 The evaluated metrics can be ease of use, task error rates, completion rate, effort, learning, efficiency and effectiveness; these metrics generate data which can be recorded in videos, facial expressions, mouse movements, and typed keys that are recorded in a log. They can also be obtained through checklists, questionnaires, interviews or use observation.
 
 ## **P6. Define Metrics Language Validation**
