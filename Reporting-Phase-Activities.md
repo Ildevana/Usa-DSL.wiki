@@ -17,6 +17,7 @@ The study protocol should be described as each step is defined, executed and ana
 ![R5. Report Conduction Evaluation](https://github.com/Ildevana/Usa-DSL/blob/master/R5.%20ReportConductionEvaluation.png)
 
 IHC evaluation method must be described and can be:
+
 **Usability Test** - This evaluation aims to test whether potential users would use the language developed to model the domain to which it was proposed.
 
 **Heuristic evaluation** - this is a usability inspection method, which is applied by IHC specialists who are guided by a set of heuristics developed by Nielsen. This method aims to identify usability problems in the evaluated language.
