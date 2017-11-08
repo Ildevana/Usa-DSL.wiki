@@ -44,10 +44,33 @@
 
 ## [Analysis Phase Activities](https://github.com/Ildevana/Usa-DSL/wiki/Analysis-Phase-Activities)
 
+* **[A1. Analyze Evaluator Profiles](https://github.com/Ildevana/Usa-DSL/wiki/Analysis-Phase-Activities#a1-analyze-evaluator-profiles)**
 
+* **[A4. Analyze the Developed Protocol](https://github.com/Ildevana/Usa-DSL/wiki/Analysis-Phase-Activities#a4-analyze-the-developed-protocol)**
+
+* **[A7. Analyze the Collected Data](https://github.com/Ildevana/Usa-DSL/wiki/Analysis-Phase-Activities#a7-analyze-the-collected-data)**
+
+* **[A9. Analyze the Performed Tasks](https://github.com/Ildevana/Usa-DSL/wiki/Analysis-Phase-Activities#a9-analyze-the-performed-tasks)**
+
+* **[A11. Analyze the Documentation](https://github.com/Ildevana/Usa-DSL/wiki/Analysis-Phase-Activities#a11-analyze-the-documentation)**
 ***
 
 
 ## [Reporting Phase Activities](https://github.com/Ildevana/Usa-DSL/wiki/Reporting-Phase-Activities)
 
+* **[R1. Report the Profiles](https://github.com/Ildevana/Usa-DSL/wiki/Reporting-Phase-Activities#r1-report-the-profiles)**
+
+* **[R2. Report Subjects Number and the Form Used](https://github.com/Ildevana/Usa-DSL/wiki/Reporting-Phase-Activities#r2-report-subjects-number-and-the-form-used)**
+
+* **[R4. Report the Developed Protocol](https://github.com/Ildevana/Usa-DSL/wiki/Reporting-Phase-Activities#r4-report-the-developed-protocol)**
+
+* **[R5. Report Conduction Evaluation](https://github.com/Ildevana/Usa-DSL/wiki/Reporting-Phase-Activities#r5-report-conduction-evaluation)**
+
+* **[R7. Report Data Analysis](https://github.com/Ildevana/Usa-DSL/wiki/Reporting-Phase-Activities#r7-report-data-analysis)**
+
+* **[R8. Report the Instruments](https://github.com/Ildevana/Usa-DSL/wiki/Reporting-Phase-Activities#r8-report-the-instruments)**
+
+* **[R9. Report Tasks Analysis](https://github.com/Ildevana/Usa-DSL/wiki/Reporting-Phase-Activities#r9-report-tasks-analysis)**
+
+* **[R11. Report the Results and Analysis Information](https://github.com/Ildevana/Usa-DSL/wiki/Reporting-Phase-Activities#r11-report-the-results-and-analysis-information)**
 ***
