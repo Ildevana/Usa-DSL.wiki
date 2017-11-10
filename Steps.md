@@ -19,9 +19,10 @@ The Empirical Study Method suggested for Usa-DSL is based on the Wohlin et al. p
 
 The evaluation methods defined Usa-DSL can be user observation evaluation, for example usability testing, or inspection evaluation, for example heuristic evaluation. The user observation evaluation must be applied when the study intention is to obtain the end users opinion about the DSL usability aspects. The inspection evaluation aims to verify the relevance of the language on the usability specialist level.
 
+
 ### Step 6 - Metrics
 
-The metrics used on Usa-DSL were defined from an SLR mapping Rodrigues:2017. They are comprehension/learning, ease of use, effort/conclusion time, observed complexity and efficiency. These metrics will guide the definition of the evaluation instruments questions to be applied during the evaluation. Similarly to Step 3, this step has only one activity performed during the Planning phase.
+The metrics used on USA-DSL were defined from an SLR mapping Rodrigues:2017. The metrics are comprehension/learning, ease of use, effort/conclusion time, observed complexity and efficiency. These metrics will guide the definition of the evaluation instruments questions to be applied during the evaluation. Similarly to Step 3, this step has only one activity performed during the Planning phase.
 
 ### Step 7 - Gathering Instruments
 
@@ -29,15 +30,18 @@ The instruments were based on the studies of Preece:2015 and Rouly:2014, e.g. he
 
 ### Step 8 - Evaluation Instructions
 
-According to Wohlin et.al., the evaluation instructions can be composed of use manual, instruments or task to be performed. These instruments must be distributed and used when executing an empirical method. They are used, for example, to clarify the  participants of the evaluation on what will be evaluated and when the evaluation will take place. 
+According to [Wohlin et.al.](https://github.com/Ildevana/Usa-DSL/wiki/References#20-c-wohlin-p-runeson-m-h%C3%B6st-m-c-ohlsson-b-regnell-and-a-wessl%C3%A9n-experimentation-in-software-engineering-an-introduction-springer---verlag-berlin-heidelberg-norwell-ma-usa-2012), the evaluation instructions can be composed of a use manual, instruments or tasks to be performed. These instruments must be distributed and used when executing an empirical method. They are used, for example, to clarify the participants of the evaluation on what will be evaluated and when the evaluation will take place.
+ 
 
 ### Step 9 - Evaluation Conduction
 
-This is the step in which the aspects defined on the previous steps applied. Therefore, it is necessary that the previous steps were executed and tested thoroughly, before involving the evaluation participants. Hence, a pilot test must be executed prior to the application of the evaluation to the actual participants. This will guarantee that the evaluation is viable. Furthermore, it is also important to guarantee that the needed number of participants will be achieved, otherwise, the results may not be statistically relevant, if a quantitative evaluation is being performed. 
+This is the step in which the aspects defined on the previous steps are applied. Therefore, it is necessary that the previous steps were executed and tested thoroughly, before involving the evaluation participants. Hence, a pilot test must be executed prior to the application of the evaluation to the actual participants. This will guarantee that the evaluation is viable. Furthermore, it is also important to guarantee that the needed number of participants will be achieved, otherwise, the results may not be statistically relevant, if a quantitative evaluation is being performed.
+ 
 
 ### Step 10 - Data Packaging
 
-When the evaluation is finalized, the used material for training and collected data should be stored in a safe place with easy access in order to allow the study replication when necessary. This will allow future language evaluation and its comparison with the new collected data.
+When the evaluation is finalized, the used material for training and collecting data should be stored in a safe place with easy access in order to allow the study replication when necessary. This will allow future language evaluation and its comparison with the new collected data.
+
 
 ### Step 11 - Evaluation Reporting
 
