@@ -3,8 +3,7 @@
 #### 3. A. Barisic, V. Amaral, and M. Goulão. Usability Evaluation of Domain-Specific Languages. In Quality of Information and Communications Technology, pages 342–347, Setembro 2012.
 #### 4. A. Barisic, V. Amaral, M. Goulão, and B. Barroca. Evaluating the Usability of Domain-Specific Languages. Formal and Practical Aspects of Domain-Specific Languages: Recent Developments, 2012.
 #### 5. A. Barisic, V. Amaral, M. Goulão, and B. Barroca. Quality in Use of Domain-specific Languages: A Case Study. In 3rd ACM SIGPLAN Workshop on Evaluation and Usability of Programming Languages and Tools, pages 65–72, New York, NY, USA, 2011. ACM.
-#### 6. M. Bernardino, A. Zorzo, and E. Rodrigues. Canopus: A Domain-Specific Language for Modeling Performance Testing. In 9
-th International Conference on Software Testing, Verification and Validation, pages 157–167. IEEE, April 2016.
+#### 6. M. Bernardino, A. Zorzo, and E. Rodrigues. Canopus: A Domain-Specific Language for Modeling Performance Testing. In 9th International Conference on Software Testing, Verification and Validation, pages 157–167. IEEE, April 2016.
 #### 7. F. Cuenca, J. V. d. Bergh, K. Luyten, and K. Coninx. A User Study for Comparing the Programming Efficiency of Modifying Executable Multimodal Interaction Descriptions: A Domain-Specific Language Versus Equivalent Event-callback Code. In 6th Workshop on Evaluation and Usability of Programming Languages and Tools, pages 31–38, New York, NY, USA, 2015. ACM.
 #### 8. A. B. Ewais and O. De Troyer. A Usability Evaluation of Graphical Modelling Languages for Authoring Adaptive 3D Virtual Learning Environments. In 6th International Conference on Computer Supported Education, pages 459–466, 2014.
 #### 9. M. Fowler. Domain Specific Languages. Addison-Wesley Professional, 1 edition, 2010.
