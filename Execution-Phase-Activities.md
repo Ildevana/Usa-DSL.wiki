@@ -1,3 +1,4 @@
+`under development`
 ## **E1. Apply Instruments to Identify Profiles**
 ![E1. Apply Instruments to Identify Profiles](https://github.com/Ildevana/Usa-DSL/blob/master/E1.ApplyInstruments%20IdentifyProfiles.png)
 
@@ -42,4 +43,3 @@ In addition to the interview, the researcher can choose only the use of the ques
 
 After performing the evaluation, the collected data should be collected and stored in a database or other location in order to compile the data later. At the time of storing the obtained data, the data type must be taken into account. If they are quantitative data, it is important to tabulate them so that their behavior can be observed later and thus to obtain conclusions. If the data is qualitative, it is important to process the interviews, annotations, answers to open questions, recordings and access logs, trying to obtain standards and a set of relevant information for the study.
 
-`under development`
