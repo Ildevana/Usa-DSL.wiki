@@ -7,8 +7,8 @@ The user profile can be defined by:
 
 **Domain Analyst** must have knowledge about the domain of the language being modeled and have experience in this type of application.
 
-**Domain Developer** this profile may be from those who developed the language or from a developer with experience in DSL development and / or in the language domain. 
-
+**Domain Developer** this profile may be from those who developed the language or from a developer with experience in DSL development and / or in the domain language.
+ 
 **Domain Tester** a test professional who has knowledge in both DSL and the domain being evaluated.
 
 Domain experts do not need to have previous usability testing experience, but are expected to have some experience in the Domain being evaluated.
@@ -18,9 +18,10 @@ Domain experts do not need to have previous usability testing experience, but ar
 
 ![DefineInformedConsentTerm](https://github.com/Ildevana/Usa-DSL/blob/master/P2.%20DefineInformedConsentTerm.png)
 
-**Informed Consent Term (TCLE)** this must present the research objectives, the right to withdraw at any time and the confidentiality of their data.
+**Informed Consent Term (TCLE)** this must present the research objectives, the right to withdraw at any time and the confidentiality of the participants’ data.
 
-**Term Data Access Agreement (TCUD)** in this term is also defined the objective of the research, the data to be accessed, the right of withdrawal in the provision of access and secrecy of the information obtained.
+**Term Data Access Agreement (TCUD)** in this term it is defined the objective of the research, the data to be accessed, the right of withdrawal in the provision of access and secrecy of the information obtained.
+
 
 ## **P3. Define Data Type**
 
@@ -37,18 +38,20 @@ Data can still be combined by using multiple choice questionnaires and open ques
 
 The empirical experimental method will be determined soon after the definition of the participant's profile and the data to be collected. With these steps aligned, we search for the type of experimental method to be applied.
 
-**Experiment Controlled** - From the combination of the four previously defined profiles, the quantitative data type and the usability test evaluation method, the study uses as an experimental method a controlled experiment. It should be noted that in a controlled experiment qualitative data can also be obtained from open questions.
+**Controlled Experimental** - From the combination of the four previously defined profiles, the quantitative data type and the usability test evaluation method, the study uses as an experimental method: the controlled experiment. It should be noted that in a controlled experiment the qualitative data can also be obtained from open questions.
 
-**Survey** - In case the objective is to obtain quantitative data in an online environment, having at least one of the profiles, it is suggested that a survey be performed.
- 
+**Survey** -  In case the objective is to obtain quantitative data in an online environment, having at least one of the profiles, it is suggested to perform a survey.
+
 **Case Study** - Nevertheless, if the study is carried out in a natural environment or in a company and the profiles are Analyst, Developer and Domain Tester and the qualitative data, the evaluation will use a case study as an experimental method.
 
 ## **P5. Define Evaluation Usability Type**
 ![P5. DefineEvaluationUsabilityType](https://github.com/Ildevana/Usa-DSL/blob/master/P5.%20DefineEvaluationUsabilityType.png)
 
-**Heuristic Evaluation** - a method developed by Nielsen that suggests an evaluation by IHC specialists with experience in this type of evaluation, also recommends that the inspection be performed by a number of three to five evaluators with the purpose of identifying the greatest number of usability problems . Heuristic evaluation is a usability inspection method and follows a set of 10 principles e.g. consistency, flexibility and efficiencies, for which the evaluator fills a heuristic checklist containing the annotations of the problems encountered.
+**Heuristic Evaluation** - a method developed by Nielsen that suggests an evaluation by HCI specialists with experience in this type of evaluation, it also recommends that the inspection must be performed by a number of three to five evaluators with the purpose of identifying the greatest number of usability problems. Heuristic evaluation is a usability inspection method and follows a set of 10 principles e.g. consistency, flexibility and efficiencies, for which the evaluator fills a heuristic checklist containing the annotations of the problems encountered.
 
-**Usability Testing** - This evaluation can be applied to any of the profiles, provided you know the language domain. These tests can be applied in a controlled environment or in the natural environment, always respecting the chosen experimental empirical method.
+
+**Usability Test** - This evaluation can be applied to any of the profiles, provided you know the language domain. These tests can be applied in a controlled environment or in the natural environment, always respecting the chosen experimental empirical method. The evaluated metrics can be ease of use, task error rates, completion rate, effort, learning, efficiency and effectiveness; these metrics generate data which can be recorded in videos, facial expressions, mouse movements, and typed keys that are recorded in a log. They can also be obtained through checklists, questionnaires, interviews or use observation.
+
 The evaluated metrics can be ease of use, task error rates, completion rate, effort, learning, efficiency and effectiveness; these metrics generate data which can be recorded in videos, facial expressions, mouse movements, and typed keys that are recorded in a log. They can also be obtained through checklists, questionnaires, interviews or use observation.
 
 ## **P6. Define Metrics Language Validation**
@@ -66,7 +69,7 @@ The metrics suggested in this Framework serve to guide the development of issues
 
 **Completion Rate** - number of tasks performed.
 
-**Task Error Rate** - Number of errors made while performing the task.
+**Task Error Rate** - number of errors made while performing the task
 
 **Efficiency** - can be measured by the number of tasks performed divided by the time used to perform them.
 
@@ -77,11 +80,11 @@ The metrics suggested in this Framework serve to guide the development of issues
 
 The collection instruments that make up the Framework are:
 
-**Heuristic Checklist** - A document containing questions based on the principles of usability proposed by Nielsen and guided by metrics defined by the US-DSL Framework.
+**Heuristic Checklist** - A document containing questions based on the principles of usability proposed by Nielsen and guided by metrics defined by the USA-DSL Framework.
 
 **Log Capture** - Software installed on the computer where the proposed tasks in the evaluation will be performed.
 
-**Use Observation** - The evaluator will observe and make notes about the participants who are performing the proposed tasks for language evaluation. Video recordings, data logs, and photographs can still be used to capture as much information as possible.
+**Use Observation** - The evaluator will observe and make notes about the participants who are performing the proposed tasks for the language evaluation. Video recordings, data logs, and photographs can still be used to capture as much information as possible.
 
 **Interview** - The evaluator will hold an open and / or closed question session that is recorded in audio or video and will be transcribed for evaluation purposes. Annotations are still made by the interviewer to obtain information that is noticed at the time of the evaluation.
 
@@ -103,7 +106,7 @@ As system instructions the Framework defines:
 
 The evaluation site should be defined at the beginning of the planning, respecting the definition of the experimental method and evaluation. These locations can be at:
 
-**Laboratory** - In this environment the evaluator has control over the threats of the study, as well as about the actions of the participants, avoiding interruptions of the test.
+**Laboratory** -  in this environment the evaluator has control over the threats of the study, as well as about the actions of the participants, avoiding interruptions of the test.
 
 **WEB / E-mail** - the evaluation in this case can be sent by email or via a link from a web page. This type of evaluation becomes less formal and the evaluator is not guaranteed the participant's response. In this case, the evaluator will not be able to measure time or perform user recordings because these data do not have the necessary accuracy as in a laboratory test.
 
@@ -113,13 +116,13 @@ The evaluation site should be defined at the beginning of the planning, respecti
 
 ![P10. DefineDataStorage](https://github.com/Ildevana/Usa-DSL/blob/master/P10.%20DefineDataStorage.png)
 
-Data packaging is an important activity because storing the information and documents used in the evaluation will later be able to replicate the evaluation. Information about the evaluation can be stored in:
+Data packaging is an important activity because storing the information and documents used in the evaluation will make the replication the evaluation possible in the future. Information about the evaluation can be stored in:
 
 **Data Repository** - storage in a database that is easily accessible by evaluators, which can be in the cloud or in a physical environment within a research lab or company.
 
-**Recording Actions** - These recordings can be through logs, stored in the appraiser's own machine, in video or audio and can be available on a USB stick or DVD.
+**Recording Actions** - recordings can be through logs, stored in the appraiser's own machine, in video or audio and can be available on a USB stick or DVD.
 
-**Printed Documents** - Documents used to assist in training, task descriptions and questionnaires must be archived by the researcher in order to be consulted as needed.
+**Printed Documents** - documents used to assist in training, task descriptions and questionnaires must be archived by the researcher in order to be consulted if needed.
 
 ## **P11. Define Study Reporting**
 
