@@ -1,7 +1,7 @@
 ## **R1. Report the Profiles**
 ![R1. Report the Profiles](https://github.com/Ildevana/Usa-DSL/blob/master/R1.%20ReportProfiles.png)
 
-When reporting the participants' profile, the classification and the total number of participants who performed the evaluation, should be taken into account. Nevertheless, other information should be described if it appears in the characterization questionnaire.
+When reporting the participants' profile, the classification and the total number of participants who performed the evaluation should be taken into account. Nevertheless, other information should be described if it appears in the characterization questionnaire.
 
 ## **R2. Report Subjects Number and the Form Used**
 ![R2. Report Subjects Number and the Form Used](https://github.com/Ildevana/Usa-DSL/blob/master/R2.%20ReportSubjectsNumberFormUsed.png)
@@ -16,11 +16,12 @@ The study protocol should be described as each step is defined, executed and ana
 ## **R5. Report Conduction Evaluation**
 ![R5. Report Conduction Evaluation](https://github.com/Ildevana/Usa-DSL/blob/master/R5.%20ReportConductionEvaluation.png)
 
-IHC evaluation method must be described and can be:
+HCI evaluation method must be described and it can be:
 
-**Usability Test** - This evaluation aims to test whether potential users would use the language developed to model the domain to which it was proposed.
+**Usability Test** - this evaluation aims to test whether potential users would use the language developed to model the domain to which it was proposed.
 
-**Heuristic evaluation** - this is a usability inspection method, which is applied by IHC specialists who are guided by a set of heuristics developed by Nielsen. This method aims to identify usability problems in the evaluated language.
+
+**Heuristic evaluation** - this is a usability inspection method, which is applied by HCI specialists who are guided by a set of heuristics developed by Nielsen. This method aims to identify usability problems in the evaluated language.
 
 ## **R7. Report Data Analysis**
 ![R7. Report Data Analysis](https://github.com/Ildevana/Usa-DSL/blob/master/R7.%20ReportDataAnalysis.png)
