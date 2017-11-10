@@ -1,14 +1,14 @@
 ## **E1. Apply Instruments to Identify Profiles**
 ![E1. Apply Instruments to Identify Profiles](https://github.com/Ildevana/Usa-DSL/blob/master/E1.ApplyInstruments%20IdentifyProfiles.png)
 
-This activity is intended to apply a questionnaire that characterizes the profile of the evaluation of participants. 
-This document is used to obtain information such as: DSL / Domain experience time, training, area of activity
+This activity is intended to apply a questionnaire that characterizes the profile of the evaluation of participants. This document is used to obtain information such as: DSL / Domain experience time, training, area of activity.
 
 ## **E2. Introduce the Form and Collect Signatures of Subjects**
 
 ![E2. Introduce the Form and Collect Signatures of Subjects](https://github.com/Ildevana/Usa-DSL/blob/master/E2.IntroduceFormCollectSignaturesSubjects.png)
 
-At this stage the TCLE must be presented to the participants and after their reading and consent, must be signed and given a copy to the researcher conducting the evaluation. The TCUD should be presented and read to the person responsible for releasing access to the data to be consulted and after the analysis and consent, it must be signed and delivered to the researcher responsible for conducting the evaluation.
+At this stage, the TCLE must be presented to the participants and after their reading and consent, must be signed and given a copy to the researcher conducting the evaluation. The TCUD should be presented and read to the person responsible for releasing access to the data to be consulted and after the analysis and consent, it must be signed and delivered to the researcher responsible for conducting the evaluation.
+
 
 ## **E4. Develop and Conduct Protocol**
 ![E4. Develop and Conduct Protocol](https://github.com/Ildevana/Usa-DSL/blob/master/E4.DevelopConductProtocol.png)
@@ -28,8 +28,7 @@ By applying the characterization questionnaires, collecting instruments and obta
 ## **E8. Introduce Instruments of Instruction and Conduct Training**
 ![E8. Introduce Instruments of Instruction and Conduct Training](https://github.com/Ildevana/Usa-DSL/blob/master/E8.IntroduceInstrumentsInstructionConductTraining.png)
 
-The presentation and training are intended to guide the functioning of the language, regarding syntax and semantics, as well as  instruct on the usage scenario, that is, explain the task to be performed in the evaluation process.
-The delivery of the language manual and usage scenario refers to the delivery of the printed or online document. This document describes the functioning of the language, as for the syntax and semantics, it still contains the description of the usage scenario that must be expressed as a requirement or task.
+The presentation and training are intended to guide the functioning of the language, regarding syntax and semantics, as well as to instruct on the usage scenario, that is, explain the task to be performed in the evaluation process. The delivery of the language manual and usage scenario refers to the delivery of the printed or online document. This document describes the functioning of the language and its the syntax and semantics, it still contains the description of the usage scenario that must be expressed as a requirement or task.
 
 ## **E9. Execution of  Tasks and Evaluation Conduction**
 ![E9. Execution of  Tasks and Evaluation Conduction](https://github.com/Ildevana/Usa-DSL/blob/master/E9.ExecutionofTasksEvaluationConduction.png)
@@ -41,6 +40,5 @@ In addition to the interview, the researcher can choose only the use of the ques
 ## **E10. Store Data Obtained**
 ![E10. Store Data Obtained](https://github.com/Ildevana/Usa-DSL/blob/master/E10.StoreDataObtained.png)
 
-After performing the evaluation, the collected data should be collected and stored in a database or other location in order to compile the data later.
-At the time of storing the obtained data, the data type must be taken into account. If they are quantitative data, it is important to tabulate them so that their behavior can be observed later and thus to obtain conclusions. If the data is qualitative, we should try to process the interviews, annotations, answers to open questions, recordings and access logs, trying to obtain standards and a set of relevant information for the study.
+After performing the evaluation, the collected data should be collected and stored in a database or other location in order to compile the data later. At the time of storing the obtained data, the data type must be taken into account. If they are quantitative data, it is important to tabulate them so that their behavior can be observed later and thus to obtain conclusions. If the data is qualitative, it is important to process the interviews, annotations, answers to open questions, recordings and access logs, trying to obtain standards and a set of relevant information for the study.
 
