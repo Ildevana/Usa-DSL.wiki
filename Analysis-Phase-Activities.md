@@ -19,7 +19,7 @@ When analyzing the data collected during the evaluation, standardization, hypoth
 ## **A9. Analyze the Performed Tasks**
 ![A9. Analyze the Performed Tasks](https://github.com/Ildevana/Usa-DSL/blob/master/A9.%20AnalyzePerformedTasks.png)
 
-The developed models should be checked by more than one researcher and individually to verify and obtain the task execution rate and the error rate committed by the participants and achieve the highest possible accuracy. After the analysis will be discarded those that did not reach the objectives of the task or did not complete the task that was intended to perform the evaluation.
+The developed models should be checked by more than one researcher and individually to verify and obtain the task execution rate and the error rate committed by the participants and achieve the highest accuracy possible. After, the analysis of  those that did not reach the objectives of the task or did not complete the task that was intended to perform the evaluation will be discarded.
 
 ## **A11. Analyze the Documentation**
 ![A11. Analyze the Documentation](https://github.com/Ildevana/Usa-DSL/blob/master/A11.%20AnalyzeDocumentation.png)
