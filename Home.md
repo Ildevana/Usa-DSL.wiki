@@ -27,7 +27,7 @@
 
 
   * [Activities](https://github.com/Ildevana/Usa-DSL/wiki/Activities)
-    * [Definition Phase Activities](https://github.com/Ildevana/Usa-DSL/wiki/Activities#definition-phase-activities)
+    * [Planning Phase Activities](https://github.com/Ildevana/Usa-DSL/wiki/Activities#planning-phase-activities)
     * [Execution Phase Activities](https://github.com/Ildevana/Usa-DSL/wiki/Activities#execution-phase-activities)
     * [Analysis Phase Activities](https://github.com/Ildevana/Usa-DSL/wiki/Activities#analysis-phase-activities)
     * [Reporting Phase Activities](https://github.com/Ildevana/Usa-DSL/wiki/Activities#reporting-phase-activities)
