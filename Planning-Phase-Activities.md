@@ -4,7 +4,7 @@
 
 The user profile can be defined by:
 
-**Expert in Human Computer Interaction** must have experience in evaluation, knowledge in usability testing and heuristic evaluation.
+**Expert in Human Computer Interaction** must have experience in evaluation, knowledge in usability testing and [Heuristic Evaluation](https://github.com/Ildevana/Usa-DSL/wiki/Heuristic-Evaluation).
 
 **Domain Analyst** must have knowledge about the domain of the language being modeled and have experience in this type of application.
 
