@@ -4,7 +4,7 @@
 
 The user profile can be defined by:
 
-**Expert in Human Computer Interaction** must have experience in evaluation, knowledge in usability testing and [Heuristic Evaluation](https://github.com/Ildevana/Usa-DSL/wiki/Heuristic-Evaluation).
+**Expert in Human Computer Interaction** must have experience in evaluation, knowledge in usability testing and heuristic evaluation.
 
 **Domain Analyst** must have knowledge about the domain of the language being modeled and have experience in this type of application.
 
@@ -48,7 +48,7 @@ The empirical experimental method will be determined soon after the definition o
 ## **P5. Define Evaluation Usability Type**
 ![P5. DefineEvaluationUsabilityType](https://github.com/Ildevana/Usa-DSL/blob/master/P5.%20DefineEvaluationUsabilityType.png)
 
-**Heuristic Evaluation** - a method developed by Nielsen that suggests an evaluation by HCI specialists with experience in this type of evaluation, it also recommends that the inspection must be performed by a number of three to five evaluators with the purpose of identifying the greatest number of usability problems. Heuristic evaluation is a usability inspection method and follows a set of 10 principles e.g. consistency, flexibility and efficiencies, for which the evaluator fills a heuristic checklist containing the annotations of the problems encountered.
+**[Heuristic Evaluation](https://github.com/Ildevana/Usa-DSL/wiki/Heuristic-Evaluation)** - a method developed by Nielsen that suggests an evaluation by HCI specialists with experience in this type of evaluation, it also recommends that the inspection must be performed by a number of three to five evaluators with the purpose of identifying the greatest number of usability problems. Heuristic evaluation is a usability inspection method and follows a set of 10 principles e.g. consistency, flexibility and efficiencies, for which the evaluator fills a heuristic checklist containing the annotations of the problems encountered.
 
 
 **Usability Test** - This evaluation can be applied to any of the profiles, provided you know the language domain. These tests can be applied in a controlled environment or in the natural environment, always respecting the chosen experimental empirical method. The evaluated metrics can be ease of use, task error rates, completion rate, effort, learning, efficiency and effectiveness; these metrics generate data which can be recorded in videos, facial expressions, mouse movements, and typed keys that are recorded in a log. They can also be obtained through checklists, questionnaires, interviews or use observation.
