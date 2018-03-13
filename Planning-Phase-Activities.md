@@ -1,5 +1,5 @@
 `under development`
-##  **P1. Define Evaluatores Profile** 
+##  **P1. Define Evaluators Profile** 
 ![EvaluatoresProfiles](https://github.com/Ildevana/Usa-DSL/blob/master/P1.DefineEvaluatoresProfiles.png)
 
 The user profile can be defined by:
