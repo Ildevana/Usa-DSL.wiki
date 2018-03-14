@@ -1,3 +1,6 @@
+![PEAR Phases](https://github.com/Ildevana/Usa-DSL/blob/master/PEARphase.png)
+
+
 ### Phase 1 - Planning
 
 In this phase, the evaluator organizes the planning of the aspects that will be used in order to evaluate the DSL. This is the phase where documents must be defined and created, as well as decision-making about the data that has to be collected or what kind of user will be part of the evaluation, for example. To summarize, this phase is where the structure and planning of the evaluation will be constructed.
@@ -15,4 +18,3 @@ This phase aims to accomplish the analysis of the artifacts created on the Plann
 
 In this phase, the evaluator will register the used protocol, the created artifacts and analyzed data.
 
-![PEAR Phases](https://github.com/Ildevana/Usa-DSL/blob/master/PEARphases.png)
