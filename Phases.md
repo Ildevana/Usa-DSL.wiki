@@ -15,4 +15,4 @@ This phase aims to accomplish the analysis of the artifacts created on the Plann
 
 In this phase, the evaluator will register the used protocol, the created artifacts and analyzed data.
 
-![PEAR Phases](https://github.com/Ildevana/Usa-DSL/blob/master/PEARphases.pdf)
+![PEAR Phases](https://github.com/Ildevana/Usa-DSL/blob/master/PEARphases.png)
