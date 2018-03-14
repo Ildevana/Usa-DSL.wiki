@@ -1,5 +1,5 @@
 ***
-## [Definition Phase Activities](https://github.com/Ildevana/Usa-DSL/wiki/Definition-Phase-Activities)
+## [Planning Phase Activities](https://github.com/Ildevana/Usa-DSL/wiki/Definition-Phase-Activities)
  * **[P1. Define Evaluatores Profile](https://github.com/Ildevana/Usa-DSL/wiki/Definition-Phase-Activities#p1-define-evaluatores-profile)** 
 *  **[P2. Define Informed Consent Term](https://github.com/Ildevana/Usa-DSL/wiki/Definition-Phase-Activities#p2-define-informed-consent-term)** 
 
