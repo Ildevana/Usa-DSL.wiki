@@ -11,13 +11,19 @@ All documents used in the evaluation should be described in detail and attached 
 
 ## **R4. Report the Developed Protocol**
 ![R4. Report the Developed Protocol](https://github.com/Ildevana/Usa-DSL/blob/master/R4.%20ReportDevelopedProtocol.png)
+The Empirical Study Method (SE) used should be described in this activity:
 
+Controlled Experimental - 
+
+Survey -
+
+Case Study - 
 The study protocol should be described as each step is defined, executed and analyzed. The planned activities and ...
 
 ## **R5. Report Conduction Evaluation**
 ![R5. Report Conduction Evaluation](https://github.com/Ildevana/Usa-DSL/blob/master/R5.%20ReportConductionEvaluation.png)
 
-HCI evaluation method must be described and it can be:
+The IHC evaluation method used should be described in this activity:
 
 **Usability Test** - this evaluation aims to test whether potential users would use the language developed to model the domain to which it was proposed.
 
