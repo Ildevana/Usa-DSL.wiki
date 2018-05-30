@@ -11,14 +11,15 @@ All documents used in the evaluation should be described in detail and attached 
 
 ## **R4. Report the Developed Protocol**
 ![R4. Report the Developed Protocol](https://github.com/Ildevana/Usa-DSL/blob/master/R4.%20ReportDevelopedProtocol.png)
-The Empirical Study Method (SE) used should be described in this activity:
+
+The study protocol should be described as each step is planning, executed and analyzed. The Empirical Study Method (SE) used should be described in this activity:
 
 Controlled Experimental - 
 
 Survey -
 
 Case Study - 
-The study protocol should be described as each step is defined, executed and analyzed. The planned activities and ...
+ The planned activities and ...
 
 ## **R5. Report Conduction Evaluation**
 ![R5. Report Conduction Evaluation](https://github.com/Ildevana/Usa-DSL/blob/master/R5.%20ReportConductionEvaluation.png)
